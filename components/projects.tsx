@@ -46,25 +46,12 @@ const projects = [
     year: "2025",
     github: "",
   },
-  {
-    // Last card spans both columns so the grid has no empty slot.
-    name: "Portfolio Projects",
-    image: "/favicon.svg",
-    description:
-      "Various web applications built using Laravel, React, and modern web technologies. Experience includes building RESTful APIs, database design, frontend integration, and deployment.",
-    href: "",
-    cta: "",
-    technologies: ["Laravel", "React", "MySQL", "PostgreSQL", "Tailwind CSS"],
-    year: "2025-2026",
-    github: "https://github.com/Dipak-Bhandari",
-    className: "lg:col-span-2",
-  },
 ];
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 md:py-24">
-      <h2 className="scribble text-3xl md:text-4xl font-bold mb-4">Projects</h2>
+    <section className="py-20 md:py-24">
+      <h2 id="projects" className="scroll-mt-32 scribble text-3xl md:text-4xl font-bold mb-4">Projects</h2>
       <p className="text-muted-foreground mb-12 max-w-2xl">
         A selection of significant projects I've built and contributed to,
         showcasing diverse technical skills.

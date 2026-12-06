@@ -5,10 +5,6 @@ import { Delius_Swash_Caps, JetBrains_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "next-themes";
 import "./globals.css";
-import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
-import { AppSidebar } from "@/components/app-sidebar";
-import { Separator } from "@radix-ui/react-separator";
-import { DynamicBreadcrumb } from "@/components/dynamic-breadcrumb";
 import Navigation from "@/components/navigation";
 
 const delius = Delius_Swash_Caps({ subsets: ["latin"], weight: "400", variable: "--font-delius" });
@@ -94,28 +90,10 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {/* <SidebarProvider> */}
-            {/* <AppSidebar /> */}
-            {/* <SidebarInset> */}
-              <header className="flex h-0 shrink-0 items-center gap-2 transition-[width,height] ease-linear group-has-data-[collapsible=icon]/sidebar-wrapper:h-12 sticky top-0 z-50 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-                <div className="flex items-center gap-2 px-4">
-                  {/* <SidebarTrigger className="-ml-1" /> */}
-                  <Separator
-                    orientation="vertical"
-                    className="mr-2 data-[orientation=vertical]:h-4"
-                  />
-
-                  {/* <DynamicBreadcrumb /> */}
-                </div>
-              </header>
-              <Navigation/>
-              <div className="flex flex-1 flex-col gap-4 p-4 pt-0">
-                <div className="" >
-                  {children}
-                </div>
-              </div>
-            {/* </SidebarInset> */}
-          {/* </SidebarProvider> */}
+          <Navigation />
+          <div className="flex flex-1 flex-col gap-4 p-4 pt-0">
+            <div>{children}</div>
+          </div>
         </ThemeProvider>
         <Analytics />
         <script
@@ -129,7 +107,7 @@ export default function RootLayout({
               image: "https://dipak-bhandari.com.np/DB-logo.png",
               sameAs: [
                 "https://github.com/dipak-bhandari",
-                "https://www.linkedin.com/in/dipak-bhandari",
+                "https://www.linkedin.com/in/dipakbhandari",
                 "mailto:nescoz.dipak@gmail.com",
               ],
               jobTitle: "Full Stack Developer",
