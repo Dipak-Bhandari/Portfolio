@@ -1,13 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
 import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
-import Navigation from "@/components/navigation";
 import NewHero from "@/components/new-hero";
 import Experience from "@/components/experience";
 import Projects from "@/components/projects";
 import Skills from "@/components/skills";
-import Team from "@/components/team";
 import Contact from "@/components/contact";
 import { IconCloud } from "@/components/ui/icon-cloud";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
@@ -59,7 +56,6 @@ export default function Home() {
         <ScrollReveal variant="fadeUp">
           <Skills />
         </ScrollReveal>
-        <Team />
         <ScrollReveal variant="fadeUp">
           <Contact />
         </ScrollReveal>
@@ -93,7 +89,7 @@ export default function Home() {
                 <Github size={20} />
               </a>
               <a
-                href="https://www.linkedin.com/in/dipak-bhandari"
+                href="https://www.linkedin.com/in/dipakbhandari"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-foreground transition-colors"

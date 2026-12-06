@@ -15,8 +15,8 @@ const experiences = [
   {
     role: "Laravel Developer Intern",
     company: "Dignep Group Pvt.Ltd.",
-    period: "Nov, 2024 – Jan, 2025",
-    location: "Kathmandu",
+    period: "Oct, 2024 – Dec, 2024",
+    location: "Lalitpur",
     description:
       "Assisted in developing backend features using Laravel, following MVC architecture and coding standards. Worked with Eloquent ORM, migrations, and database queries. Supported frontend integration using Inertia.js and React for UI components and forms. Fixed bugs, tested features, and participated in code reviews under senior guidance. Gained experience with Git-based workflows and real production environments.",
     technologies: ["Laravel", "HTML", "CSS", "Inertia.js", "React", "MySQL", "Git", "MVC"],
@@ -25,8 +25,8 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 md:py-24">
-      <h2 className="scribble text-3xl md:text-4xl font-bold mb-4">
+    <section className="py-20 md:py-24">
+      <h2 id="experience" className="scroll-mt-32 scribble text-3xl md:text-4xl font-bold mb-4">
         Professional Experience
       </h2>
       <p className="text-muted-foreground mb-12 max-w-2xl">

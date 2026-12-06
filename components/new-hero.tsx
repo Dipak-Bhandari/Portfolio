@@ -84,13 +84,13 @@ export default function NewHero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="text-4xl sm:text-6xl lg:text-7xl font-bold mb-2 leading-tight tracking-tight"
+              className="w-full text-4xl sm:text-6xl lg:text-7xl font-bold mb-2 leading-tight tracking-tight"
             >
               <span className="block text-foreground">Hi, I'm</span>
               <div className="text-ink -mt-1 sm:-mt-2">
                 <MorphingText
                   texts={["Dipak", "Developer"]}
-                  className="h-16 sm:h-20 lg:h-24 justify-center lg:justify-start"
+                  className="h-16 sm:h-20 lg:h-24 text-center lg:text-left"
                 />
               </div>
             </motion.h1>
@@ -166,7 +166,7 @@ export default function NewHero() {
               </button>
 
               <a
-                href="#projects"
+                href="projects"
                 className="w-full sm:w-auto group doodle doodle-lift inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-card text-ink font-semibold"
               >
                 View My Work
@@ -194,7 +194,7 @@ export default function NewHero() {
                 <Github size={20} />
               </a>
               <a
-                href="https://www.linkedin.com/in/dipak-bhandari"
+                href="https://www.linkedin.com/in/dipakbhandari"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 doodle doodle-lift bg-card"

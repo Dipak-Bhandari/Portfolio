@@ -1,13 +1,5 @@
 "use client";
 
-import {
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "./ui/card";
-import { HyperText } from "./ui/hyper-text";
-
 const skillCategories = [
   {
     category: "Backend Development",
@@ -69,37 +61,14 @@ const skillCategories = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-20 md:py-24">
-      <h2 className="scribble text-3xl md:text-4xl font-bold mb-4">
+    <section className="py-20 md:py-24">
+      <h2 id="skills" className="scroll-mt-32 scribble text-3xl md:text-4xl font-bold mb-4">
         Skills & Expertise
       </h2>
       <p className="text-muted-foreground mb-12 max-w-2xl">
         Technical skills and expertise developed through hands-on experience with modern web technologies.
       </p>
       <div className="md:columns-2 md:gap-6">
-        <div className="doodle bg-card relative mb-6 overflow-hidden md:[column-span:all]">
-          {/* <CardHeader>
-            <CardTitle>Now Playing</CardTitle>
-            <CardDescription>Stairway to Heaven - Led Zeppelin</CardDescription>
-          </CardHeader> */}
-          {/* <CardContent>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="text-3xl font-bold text-ink mb-2 justify-start text-center">
-                <HyperText>1+</HyperText>
-                <p className="text-muted-foreground">Years of Experience</p>
-              </div>
-              <div className="text-3xl font-bold text-ink mb-2 text-center">
-                <HyperText>3+</HyperText>
-                <p className="text-muted-foreground">Major Projects</p>
-              </div>
-              <div className="text-3xl font-bold text-ink mb-2 text-center">
-                <HyperText>100%</HyperText>
-                <p className="text-muted-foreground">Client Satisfaction</p>
-              </div>
-            </div>
-          </CardContent> */}
-
-        </div>
         {skillCategories.map((category, index) => (
           <div
             key={`skill-${index}`}
@@ -116,13 +85,6 @@ export default function Skills() {
                 >
                   {skill}
                 </span>
-
-                // <span
-                //   key={i}
-                //   className="px-4 py-2 rounded-full text-sm font-medium bg-gradient-to-r from-blue-500/10 to-cyan-500/10 border border-primary/20 text-foreground hover:border-primary/50 transition-colors"
-                // >
-
-                // </span>
               ))}
             </div>
           </div>
